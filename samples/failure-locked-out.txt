@@ -1,0 +1,27 @@
+1) [chromium] › tests/login.spec.ts:13:1 › locked out user sees an error message ─────────────────
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('[data-test="error"]')
+    Expected substring: "Wrong user"
+    Received string:    "Epic sadface: Sorry, this user has been locked out."
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toContainText" locator('[data-test="error"]') with timeout 5000ms
+      - waiting for locator('[data-test="error"]')
+        14 × locator resolved to <h3 role="alert" data-test="error">…</h3>
+           - unexpected value "Epic sadface: Sorry, this user has been locked out."
+
+
+      14 |    
+      15 |     await loginPage.login(users.lockedOut.username, users.lockedOut.password);
+    > 16 |    await expect(loginPage.errorMessage).toContainText('Wrong user');
+         |                                         ^
+      17 |
+      18 | });
+      19 |
+
+        at /Users/poonamgaur/projects/saucedemo-ai-playwright/tests/login.spec.ts:16:41
+
+    Error Context: test-results/login-locked-out-user-sees-an-error-message-chromium/error-context.md
