@@ -1,0 +1,28 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › tests/inventory.spec.ts:4:1 › each product shows its own image
+[chromium] › tests/inventory.spec.ts:4:1 › each product shows its own image
+test finished, cleaning up
+
+  1) [chromium] › tests/inventory.spec.ts:4:1 › each product shows its own image ───────────────────
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: 6
+    Received: 1
+
+      10 |
+      11 |         expect(sources.length).toBeGreaterThan(0);
+    > 12 |         expect(new Set(sources).size).toBe(sources.length);
+         |                                       ^
+      13 |
+      14 | });
+      15 |
+        at /Users/poonamgaur/projects/saucedemo-ai-playwright/tests/inventory.spec.ts:12:39
+
+    Error Context: test-results/inventory-each-product-shows-its-own-image-chromium/error-context.md
+
+
+  1 failed
+    [chromium] › tests/inventory.spec.ts:4:1 › each product shows its own image ────────────────────

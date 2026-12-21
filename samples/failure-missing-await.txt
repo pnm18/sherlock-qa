@@ -1,0 +1,51 @@
+
+Running 1 test using 1 worker
+
+[1/1] [chromium] › tests/inventory.spec.ts:4:1 › each product shows its own image
+[chromium] › tests/inventory.spec.ts:4:1 › each product shows its own image
+test finished, cleaning up
+
+  1) [chromium] › tests/inventory.spec.ts:4:1 › each product shows its own image ───────────────────
+
+    Error: expect(received).toBeGreaterThan(expected)
+
+    Expected: > 0
+    Received:   0
+
+       9 |         .evaluateAll((images) => images.map((img) => img.getAttribute('src')));
+      10 |
+    > 11 |         expect(sources.length).toBeGreaterThan(0);
+         |                                ^
+      12 |         expect(set(sources).size).toBe(sources.length);
+      13 |
+      14 | });
+        at /Users/poonamgaur/projects/saucedemo-ai-playwright/tests/inventory.spec.ts:11:32
+
+    Error: locator.fill: Test ended.
+    Call log:
+      - waiting for getByPlaceholder('Username')
+        - locator resolved to <input value="" type="text" id="user-name" name="user-name" autocorrect="off" data-test="username" aria-label="Username" autocapitalize="none" placeholder="Username" class="input_error form_input"/>
+        - fill("problem_user")
+      - attempting fill action
+        - waiting for element to be visible, enabled and editable
+
+
+       at ../pages/LoginPage.ts:22
+
+      20 |
+      21 |     async login(username: string, password: string) {
+    > 22 |         await this.usernameInput.fill(username);
+         |                                  ^
+      23 |         await this.passwordInput.fill(password);
+      24 |         await this.loginButton.click();
+      25 |     }
+        at LoginPage.login (/Users/poonamgaur/projects/saucedemo-ai-playwright/pages/LoginPage.ts:22:34)
+        at /Users/poonamgaur/projects/saucedemo-ai-playwright/tests/inventory.spec.ts:5:15
+
+    Error Context: test-results/inventory-each-product-shows-its-own-image-chromium/error-context.md
+
+
+  1 failed
+    [chromium] › tests/inventory.spec.ts:4:1 › each product shows its own image ────────────────────
+
+[36m  Serving HTML report at http://localhost:9323. Press Ctrl+C to quit.[39m
