@@ -1,0 +1,42 @@
+
+Running 2 tests using 1 worker
+
+[1/2] [chromium] › tests/login.spec.ts:4:1 › standard user can login successfully
+[chromium] › tests/login.spec.ts:4:1 › standard user can login successfully
+test finished, cleaning up
+
+  1) [chromium] › tests/login.spec.ts:4:1 › standard user can login successfully ───────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: locator('#cart-badge-wrong')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" locator('#cart-badge-wrong') with timeout 5000ms
+      - waiting for locator('#cart-badge-wrong')
+
+
+       6 |     await loginPage.login(users.standard.username, users.standard.password);
+       7 |     await expect(page).toHaveURL('/inventory.html');
+    >  8 |     await expect(page.locator('#cart-badge-wrong')).toBeVisible();
+         |                                                     ^
+       9 | }
+      10 |
+      11 | );
+        at /Users/poonamgaur/projects/saucedemo-ai-playwright/tests/login.spec.ts:8:53
+
+    Error Context: test-results/login-standard-user-can-login-successfully-chromium/error-context.md
+
+
+[2/2] [chromium] › tests/login.spec.ts:13:1 › locked out user sees an error message
+[chromium] › tests/login.spec.ts:13:1 › locked out user sees an error message
+test finished, cleaning up
+
+  1 failed
+    [chromium] › tests/login.spec.ts:4:1 › standard user can login successfully ────────────────────
+  1 passed (7.4s)
+
+[36m  Serving HTML report at http://localhost:9323. Press Ctrl+C to quit.[39m
