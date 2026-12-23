@@ -1,0 +1,241 @@
+
+Running 10 tests using 1 worker
+
+[1/10] [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+[chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+test finished, cleaning up
+
+  1) [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('img.inventory_item_img').first()
+    Expected: visible
+    Received: hidden
+    Timeout:  30ms
+
+    Call log:
+      - Expect "toBeVisible" locator('img.inventory_item_img').first() with timeout 30ms
+      - waiting for locator('img.inventory_item_img').first()
+        4 × locator resolved to <img alt="Sauce Labs Backpack" class="inventory_item_img" data-test="inventory-item-sauce-labs-backpack-img" src="/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg"/>
+          - unexpected value "hidden"
+
+
+      4 | test('inventory images appear quickly after login' , async ({ page , loginPage }) => {
+      5 |    await loginPage.login(users.standard.username, users.standard.password);
+    > 6 |    await expect(page.locator('img.inventory_item_img').first()).toBeVisible({ timeout: 30 });
+        |                                                                 ^
+      7 | });
+      8 |
+        at /Users/poonamgaur/projects/saucedemo-ai-playwright/tests/flaky.spec.ts:6:65
+
+    Error Context: test-results/flaky-inventory-images-appear-quickly-after-login-chromium/error-context.md
+
+
+[2/10] [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+[chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+test finished, cleaning up
+
+  2) [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('img.inventory_item_img').first()
+    Expected: visible
+    Received: hidden
+    Timeout:  30ms
+
+    Call log:
+      - Expect "toBeVisible" locator('img.inventory_item_img').first() with timeout 30ms
+      - waiting for locator('img.inventory_item_img').first()
+        4 × locator resolved to <img alt="Sauce Labs Backpack" class="inventory_item_img" data-test="inventory-item-sauce-labs-backpack-img" src="/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg"/>
+          - unexpected value "hidden"
+
+
+      4 | test('inventory images appear quickly after login' , async ({ page , loginPage }) => {
+      5 |    await loginPage.login(users.standard.username, users.standard.password);
+    > 6 |    await expect(page.locator('img.inventory_item_img').first()).toBeVisible({ timeout: 30 });
+        |                                                                 ^
+      7 | });
+      8 |
+        at /Users/poonamgaur/projects/saucedemo-ai-playwright/tests/flaky.spec.ts:6:65
+
+    Error Context: test-results/flaky-inventory-images-appear-quickly-after-login-chromium-repeat1/error-context.md
+
+
+[3/10] [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+[chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+test finished, cleaning up
+
+  3) [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('img.inventory_item_img').first()
+    Expected: visible
+    Received: hidden
+    Timeout:  30ms
+
+    Call log:
+      - Expect "toBeVisible" locator('img.inventory_item_img').first() with timeout 30ms
+      - waiting for locator('img.inventory_item_img').first()
+        2 × locator resolved to <img alt="Sauce Labs Backpack" class="inventory_item_img" data-test="inventory-item-sauce-labs-backpack-img" src="/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg"/>
+          - unexpected value "hidden"
+
+
+      4 | test('inventory images appear quickly after login' , async ({ page , loginPage }) => {
+      5 |    await loginPage.login(users.standard.username, users.standard.password);
+    > 6 |    await expect(page.locator('img.inventory_item_img').first()).toBeVisible({ timeout: 30 });
+        |                                                                 ^
+      7 | });
+      8 |
+        at /Users/poonamgaur/projects/saucedemo-ai-playwright/tests/flaky.spec.ts:6:65
+
+    Error Context: test-results/flaky-inventory-images-appear-quickly-after-login-chromium-repeat2/error-context.md
+
+
+[4/10] [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+[chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+test finished, cleaning up
+
+[5/10] [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+[chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+test finished, cleaning up
+
+  4) [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('img.inventory_item_img').first()
+    Expected: visible
+    Received: hidden
+    Timeout:  30ms
+
+    Call log:
+      - Expect "toBeVisible" locator('img.inventory_item_img').first() with timeout 30ms
+      - waiting for locator('img.inventory_item_img').first()
+        4 × locator resolved to <img alt="Sauce Labs Backpack" class="inventory_item_img" data-test="inventory-item-sauce-labs-backpack-img" src="/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg"/>
+          - unexpected value "hidden"
+
+
+      4 | test('inventory images appear quickly after login' , async ({ page , loginPage }) => {
+      5 |    await loginPage.login(users.standard.username, users.standard.password);
+    > 6 |    await expect(page.locator('img.inventory_item_img').first()).toBeVisible({ timeout: 30 });
+        |                                                                 ^
+      7 | });
+      8 |
+        at /Users/poonamgaur/projects/saucedemo-ai-playwright/tests/flaky.spec.ts:6:65
+
+    Error Context: test-results/flaky-inventory-images-appear-quickly-after-login-chromium-repeat4/error-context.md
+
+
+[6/10] [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+[chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+test finished, cleaning up
+
+[7/10] [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+[chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+test finished, cleaning up
+
+  5) [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('img.inventory_item_img').first()
+    Expected: visible
+    Received: hidden
+    Timeout:  30ms
+
+    Call log:
+      - Expect "toBeVisible" locator('img.inventory_item_img').first() with timeout 30ms
+      - waiting for locator('img.inventory_item_img').first()
+        3 × locator resolved to <img alt="Sauce Labs Backpack" class="inventory_item_img" data-test="inventory-item-sauce-labs-backpack-img" src="/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg"/>
+          - unexpected value "hidden"
+
+
+      4 | test('inventory images appear quickly after login' , async ({ page , loginPage }) => {
+      5 |    await loginPage.login(users.standard.username, users.standard.password);
+    > 6 |    await expect(page.locator('img.inventory_item_img').first()).toBeVisible({ timeout: 30 });
+        |                                                                 ^
+      7 | });
+      8 |
+        at /Users/poonamgaur/projects/saucedemo-ai-playwright/tests/flaky.spec.ts:6:65
+
+    Error Context: test-results/flaky-inventory-images-appear-quickly-after-login-chromium-repeat6/error-context.md
+
+
+[8/10] [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+[chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+test finished, cleaning up
+
+[9/10] [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+[chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+test finished, cleaning up
+
+  6) [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('img.inventory_item_img').first()
+    Expected: visible
+    Received: hidden
+    Timeout:  30ms
+
+    Call log:
+      - Expect "toBeVisible" locator('img.inventory_item_img').first() with timeout 30ms
+      - waiting for locator('img.inventory_item_img').first()
+        2 × locator resolved to <img alt="Sauce Labs Backpack" class="inventory_item_img" data-test="inventory-item-sauce-labs-backpack-img" src="/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg"/>
+          - unexpected value "hidden"
+
+
+      4 | test('inventory images appear quickly after login' , async ({ page , loginPage }) => {
+      5 |    await loginPage.login(users.standard.username, users.standard.password);
+    > 6 |    await expect(page.locator('img.inventory_item_img').first()).toBeVisible({ timeout: 30 });
+        |                                                                 ^
+      7 | });
+      8 |
+        at /Users/poonamgaur/projects/saucedemo-ai-playwright/tests/flaky.spec.ts:6:65
+
+    Error Context: test-results/flaky-inventory-images-appear-quickly-after-login-chromium-repeat8/error-context.md
+
+
+[10/10] [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+[chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login
+test finished, cleaning up
+
+  7) [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator:  locator('img.inventory_item_img').first()
+    Expected: visible
+    Received: hidden
+    Timeout:  30ms
+
+    Call log:
+      - Expect "toBeVisible" locator('img.inventory_item_img').first() with timeout 30ms
+      - waiting for locator('img.inventory_item_img').first()
+        3 × locator resolved to <img alt="Sauce Labs Backpack" class="inventory_item_img" data-test="inventory-item-sauce-labs-backpack-img" src="/assets/sauce-backpack-1200x1500-CjRW-Djj.jpg"/>
+          - unexpected value "hidden"
+
+
+      4 | test('inventory images appear quickly after login' , async ({ page , loginPage }) => {
+      5 |    await loginPage.login(users.standard.username, users.standard.password);
+    > 6 |    await expect(page.locator('img.inventory_item_img').first()).toBeVisible({ timeout: 30 });
+        |                                                                 ^
+      7 | });
+      8 |
+        at /Users/poonamgaur/projects/saucedemo-ai-playwright/tests/flaky.spec.ts:6:65
+
+    Error Context: test-results/flaky-inventory-images-appear-quickly-after-login-chromium-repeat9/error-context.md
+
+
+  7 failed
+    [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ─────────────
+    [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ─────────────
+    [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ─────────────
+    [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ─────────────
+    [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ─────────────
+    [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ─────────────
+    [chromium] › tests/flaky.spec.ts:4:1 › inventory images appear quickly after login ─────────────
+  3 passed (9.6s)
