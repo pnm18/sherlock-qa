@@ -5,6 +5,7 @@ import { writeFileSync } from "fs";
 
 
 async function main(){
+    const url = process.argv[2]  ?? "https://www.saucedemo.com";
     const browser = await chromium.launch({ headless : false});
     const page = await browser.newPage();
     const failedRequests: string[]= [];
@@ -15,7 +16,7 @@ async function main(){
     } 
     });
 
-    await  page.goto("https://www.saucedemo.com");
+    await  page.goto(url);
     await page.getByPlaceholder("Username").fill("problem_user");
     await page.getByPlaceholder("Password").fill("secret_sauce");
     await page.getByRole("button" , { name : "Login"}).click();
