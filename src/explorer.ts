@@ -1,7 +1,7 @@
 import { chromium } from "playwright";
 import "dotenv/config";
 import { reviewFindings } from "./explorerReview";
-
+import { writeFileSync } from "fs";
 
 
 async function main(){
@@ -26,6 +26,7 @@ async function main(){
     const findings = `Page: inventory, user: problem_user.\nProduct image sources:\n${sources.join("\n")}\nFailed requests:\n${failedRequests.join("\n")}`;
     const review = await reviewFindings(findings);
     console.log(review);
+    writeFileSync("explorer-report.md", review);
 
     await browser.close();
     
