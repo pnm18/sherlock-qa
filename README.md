@@ -48,6 +48,13 @@ npx tsx src/triageCli.ts <path-to-failure-output-file>
 
 `report.md` in this repo is a real review of my SauceDemo Playwright framework. `samples/` holds a real failure output used for triage.
 
+## App Explorer (small version)
+
+Opens SauceDemo, logs in as problem_user, collects product image sources and failed network requests, and asks Claude to review them. The review is saved to explorer-report.md.
+Run: npx tsx src/explorer.ts
+
+Limits: works only on SauceDemo for now. Checks one page. The AI review can change between runs, so verify its findings.
+
 ## Notes
 
 AI findings are suggestions and need a human check. In my testing I verified each finding against the code before acting on it.
